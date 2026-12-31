@@ -19,9 +19,11 @@ Simple Calculators and Games
     - [Electroplating ASF calculator](https://kbralten.github.io/calculators/electroplating_asf.html)
     - [Lumber calculator](https://kbralten.github.io/calculators/lumber.html)
 
--   Static Games: A collection of browser-based games. Play them directly:
-    - [Gridlock](https://static-games.onrender.com/gridlock.html): Navigate challenging grid-based puzzles.
-    - [Math Drop](https://static-games.onrender.com/mathdrop.html): Solve equations in a fast-paced number game.
+-   [Static Games Collection](https://static-games.bralten.ca/): A collection of browser-based games. Play them directly:
+    - [Gridlock Dispatcher](https://static-games.bralten.ca/gridlock.html): Manage a chaotic parking lot and dispatch vehicles to passengers in a fast-paced puzzle game.
+    - [Word Rocket](https://static-games.bralten.ca/word_rocket.html): Solve Canadian English spelling puzzles to launch rocket missions.
+    - [Math Drop](https://static-games.bralten.ca/mathdrop.html): Shoot falling incorrect math equations in a retro-inspired arcade game.
+    - [Bee & Dog Spotter](https://static-games.bralten.ca/bee_dog_game.html): A fast-paced game helping early readers distinguish between "b" and "d".
 
 Virtual Camera
 ---------------
