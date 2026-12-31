@@ -42,6 +42,13 @@ Utilities
 
 -   [nuOTDux](https://github.com/kbralten/nuOTDux): A lightweight Windows tray GUI for OpenTabletDriver designed specifically for display tablets.
 
+Wellness
+--------
+
+-   [Moodband](https://github.com/kbralten/moodband): A private, offline-first Android app for tracking daily mood using the Fieve-Dunner mood scale (0–100), intraday swings, medications, sleep, optional symptom indicators, and external observer perspectives, with PDF/CSV export.
+-   [ActShift](https://github.com/kbralten/actshift): A gentle, local-first Behavioural Activation companion for Android with low-friction activity scheduling, blind before-and-after check-ins on the CCI 0–8 scale, and optional countdown timers.
+-   [Fillmark](https://github.com/kbralten/fillmark): A lightweight, local-first Android drink and water tracker with one-tap presets, waking-hours pacing, home screen widgets, and optional Health Connect sync.
+
 Electronics
 -----------
 
